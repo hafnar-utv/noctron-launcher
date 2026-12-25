@@ -80,6 +80,25 @@
   p { margin: 0 0 14px; }
   .lead { color: #D3D7DD; }
   .muted { color: var(--muted); }
+  .cta {
+    margin: 18px 0 4px;
+  }
+  .play-badge {
+    display: inline-block;
+    margin-left: -10px;
+    line-height: 0;
+    transition: opacity 150ms ease, transform 150ms ease;
+  }
+  .play-badge:hover, .play-badge:focus-visible {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    outline: none;
+  }
+  .play-badge img {
+    display: block;
+    height: 62px;
+    width: auto;
+  }
 
   /* Screenshot carousel */
   .section-head {
@@ -246,6 +265,12 @@
     font-size: 12.5px;
     letter-spacing: 0.04em;
   }
+  footer .trademark {
+    margin-top: 8px;
+    font-size: 11px;
+    color: #5E6670;
+    letter-spacing: 0.02em;
+  }
   @media (max-width: 680px) {
     body { padding: 24px 16px 56px; font-size: 14.5px; }
     .shot { flex: 0 0 200px; }
@@ -264,6 +289,12 @@
 
   <p class="lead">A fast, minimalist Android home screen built for focused daily use on both standard slab phones and physical QWERTY devices.</p>
   <p class="muted">No ads, no analytics, no accounts — everything stays locally on your device.</p>
+
+  <div class="cta">
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.noctron.launcher" target="_blank" rel="noopener">
+      <img src="assets/google-play-badge.png" alt="Get it on Google Play" width="160" height="62">
+    </a>
+  </div>
 
   <hr>
 
@@ -309,6 +340,7 @@
 
   <footer>
     Noctron Launcher · Android · <a href="https://github.com/hafnar-utv/noctron-launcher">github.com/hafnar-utv/noctron-launcher</a>
+    <div class="trademark">Google Play and the Google Play logo are trademarks of Google LLC.</div>
   </footer>
 </main>
 
