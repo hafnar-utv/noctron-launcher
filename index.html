@@ -81,13 +81,55 @@
   .lead { color: #D3D7DD; }
   .muted { color: var(--muted); }
 
-  /* Screenshot showcase grid */
-  .gallery {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
+  /* Screenshot carousel */
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 0 16px;
   }
+  .section-head h2 { margin: 0; }
+  .carousel-controls {
+    display: flex;
+    gap: 6px;
+  }
+  .carousel-btn {
+    background: var(--panel);
+    color: var(--fg);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    width: 32px;
+    height: 28px;
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: border-color 150ms ease, color 150ms ease;
+  }
+  .carousel-btn:hover, .carousel-btn:focus-visible {
+    border-color: #5A6272;
+    color: var(--accent);
+    outline: none;
+  }
+  .gallery {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+    -webkit-overflow-scrolling: touch;
+  }
+  .gallery::-webkit-scrollbar { height: 6px; }
+  .gallery::-webkit-scrollbar-track { background: transparent; }
+  .gallery::-webkit-scrollbar-thumb { background: var(--line); border-radius: 3px; }
   .shot {
+    flex: 0 0 230px;
+    scroll-snap-align: start;
     margin: 0;
     padding: 0;
     border: 1px solid var(--line);
@@ -97,7 +139,6 @@
     cursor: pointer;
     transition: border-color 150ms ease, transform 150ms ease;
     display: block;
-    width: 100%;
   }
   .shot:hover, .shot:focus-visible {
     border-color: #4A5160;
@@ -207,7 +248,7 @@
   }
   @media (max-width: 680px) {
     body { padding: 24px 16px 56px; font-size: 14.5px; }
-    .gallery { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .shot { flex: 0 0 200px; }
     ul.nav a { flex-wrap: wrap; gap: 4px 12px; }
   }
 </style>
@@ -226,7 +267,13 @@
 
   <hr>
 
-  <h2>Screenshots</h2>
+  <div class="section-head">
+    <h2>Screenshots</h2>
+    <div class="carousel-controls">
+      <button class="carousel-btn" type="button" id="car-prev" aria-label="Scroll screenshots left">←</button>
+      <button class="carousel-btn" type="button" id="car-next" aria-label="Scroll screenshots right">→</button>
+    </div>
+  </div>
   <div class="gallery" id="gallery">
     <button class="shot" type="button" data-index="0" aria-label="View screenshot 1: Minimalist home screen"><img src="assets/slides/01-home.webp" alt="A minimalist home screen built for focus" width="720" height="1280" loading="eager"></button>
     <button class="shot" type="button" data-index="1" aria-label="View screenshot 2: Physical QWERTY support"><img src="assets/slides/02-qwerty-home.webp" alt="First-class support for physical keyboards" width="720" height="1280" loading="eager"></button>
@@ -278,11 +325,19 @@
 
 <script>
 (() => {
-  const shots = Array.from(document.querySelectorAll('#gallery .shot img'));
+  const gallery = document.getElementById('gallery');
+  const shots = Array.from(gallery.querySelectorAll('.shot img'));
   const dialog = document.getElementById('lightbox');
   const img = document.getElementById('lightbox-img');
   const count = document.getElementById('lb-count');
   let current = 0;
+
+  document.getElementById('car-prev').addEventListener('click', () => {
+    gallery.scrollBy({ left: -244, behavior: 'smooth' });
+  });
+  document.getElementById('car-next').addEventListener('click', () => {
+    gallery.scrollBy({ left: 244, behavior: 'smooth' });
+  });
 
   function show(index) {
     current = (index + shots.length) % shots.length;
@@ -291,7 +346,7 @@
     count.textContent = `${current + 1} / ${shots.length}`;
   }
 
-  document.getElementById('gallery').addEventListener('click', (e) => {
+  gallery.addEventListener('click', (e) => {
     const btn = e.target.closest('.shot');
     if (!btn) return;
     show(Number(btn.dataset.index));
