@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report something that isn't working as expected in Noctron Launcher
+labels: ["bug", "needs-info"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: e.g. OnePlus 13, Unihertz Titan 2, Pixel 9
+    validations:
+      required: true
+  - type: dropdown
+    id: form_factor
+    attributes:
+      label: Form factor
+      options:
+        - Standard slab phone
+        - Physical QWERTY phone
+        - Foldable / Tablet
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Android & Noctron version
+      placeholder: e.g. Android 15 · Noctron 1.86
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Tap / press '...'
+        3. See error
+    validations:
+      required: false

@@ -1,0 +1,33 @@
+name: Feature Request
+description: Suggest an improvement or new idea for Noctron Launcher
+labels: ["feature-request"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Home screen & app list
+        - Widgets
+        - Physical QWERTY / keyboard navigation
+        - Command Bar & slash commands
+        - Notification Hub
+        - Media controls
+        - Theme Hub & icons
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or customization option clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Why would this help?
+      description: Optional — share your device or workflow so we understand the use case.
+    validations:
+      required: false
