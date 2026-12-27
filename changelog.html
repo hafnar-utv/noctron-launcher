@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog — Noctron Launcher</title>
+<meta name="description" content="Release history and highlights for Noctron Launcher (com.noctron.launcher).">
+<meta name="theme-color" content="#050608">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #050608;
+    --panel: #0B0C0F;
+    --fg: #E7E9EC;
+    --muted: #8A929D;
+    --line: #23262B;
+    --accent: #C7CED8;
+    --mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--mono);
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    padding: 56px 24px 80px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .back {
+    display: inline-block;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    margin-bottom: 32px;
+  }
+  .back:hover, .back:focus-visible { color: var(--accent); }
+  h1 {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+  }
+  .lead {
+    margin: 0 0 36px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  article.release {
+    padding: 24px 0;
+    border-top: 1px solid var(--line);
+  }
+  article.release:last-of-type {
+    border-bottom: 1px solid var(--line);
+  }
+  .release-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
+  .release-head h2 {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--fg);
+    margin: 0;
+  }
+  .release-date {
+    color: var(--muted);
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  ul {
+    margin: 0;
+    padding-left: 18px;
+    color: #D3D7DD;
+  }
+  li {
+    margin-bottom: 8px;
+    font-size: 14.5px;
+  }
+  li:last-child { margin-bottom: 0; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 48px;
+    color: var(--muted);
+    font-size: 12.5px;
+    letter-spacing: 0.04em;
+  }
+  @media (max-width: 520px) {
+    body { padding: 36px 16px 64px; font-size: 14px; }
+    .release-head { flex-wrap: wrap; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← Noctron Launcher</a>
+
+  <h1>Changelog</h1>
+  <p class="lead">Highlights from public Google Play releases of Noctron Launcher.</p>
+
+  <article class="release">
+    <div class="release-head">
+      <h2>v1.86</h2>
+      <span class="release-date">December 2026</span>
+    </div>
+    <ul>
+      <li>Long-press app results in the Command Bar to open the app menu.</li>
+      <li>Improved home widget tap reliability and smoother bottom-sheet transitions.</li>
+      <li>Refined monochrome rendering for Silent Hub glyphs.</li>
+    </ul>
+  </article>
+
+  <footer>
+    Noctron Launcher · <a href="index.html">Home</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="licenses.html">Licenses</a>
+  </footer>
+</main>
+</body>
+</html>
