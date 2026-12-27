@@ -125,7 +125,7 @@
     <dt>App</dt><dd>Noctron Launcher (<span class="mono">com.noctron.launcher</span>)</dd>
     <dt>Developer</dt><dd>Helge Kolstad</dd>
     <dt>Contact</dt><dd><a href="mailto:noctron.launcher@gmail.com">noctron.launcher@gmail.com</a></dd>
-    <dt>Effective date</dt><dd>2026-11-24</dd>
+    <dt>Effective date</dt><dd>2026-12-27</dd>
   </dl>
 
   <p>Noctron Launcher is an Android home screen replacement. It works offline and keeps your
@@ -179,9 +179,18 @@
     </tr>
   </table>
 
-  <p class="note">Those three endpoints are the only destinations the app contacts. They are
-  ordinary web services, subject to their own privacy policies (Open-Meteo, Google, DuckDuckGo,
-  ExchangeRate-API); the launcher sends them nothing beyond what is listed above.</p>
+  <p class="note">Those three endpoints are the only web destinations the app contacts directly.
+  They are ordinary web services, subject to their own privacy policies (Open-Meteo, Google,
+  DuckDuckGo, ExchangeRate-API); the launcher sends them nothing beyond what is listed above.</p>
+
+  <h2>In-app purchase (Noctron Pro)</h2>
+  <p>Noctron Launcher offers an optional one-time lifetime unlock (<strong>Noctron Pro</strong>)
+  with no subscription and no Noctron account. Purchases, purchase restoration and promo-code
+  redemption are processed entirely by <strong>Google Play Billing</strong> and are subject to
+  Google's privacy policy. Noctron never receives or accesses your payment details, billing address
+  or Google account credentials; the app stores only a local unlock state
+  (<span class="mono">noctron_entitlement_prefs</span>) on your device so Pro remains available
+  offline.</p>
 
   <h2>On-device permissions</h2>
   <p>The launcher asks for a few sensitive permissions because a home screen cannot do its job
@@ -213,8 +222,6 @@
   <h3>Other permissions</h3>
   <ul>
     <li><span class="mono">INTERNET</span> — the three requests described above.</li>
-    <li><span class="mono">POST_NOTIFICATIONS</span> — lets the launcher post its single local
-    "silent notifications are waiting" summary.</li>
     <li><span class="mono">EXPAND_STATUS_BAR</span>, app-widget hosting and
     <span class="mono">REQUEST_DELETE_PACKAGES</span> — open the notification shade, host home-screen
     widgets and show the system uninstall dialog.</li>
@@ -232,8 +239,9 @@
   (<span class="mono">calakmwl_db</span>) from Google Cloud backup through its
   <span class="mono">data_extraction_rules.xml</span> rules, so notification content is never copied
   to Google's servers. App settings (<span class="mono">calakmwl_prefs</span> — theme, layout and
-  preference values, no message content) may be included in cloud backup according to your Android
-  backup settings.</p>
+  preference values, no message content) and the local Pro entitlement state
+  (<span class="mono">noctron_entitlement_prefs</span>) may be included in cloud backup according to
+  your Android backup settings.</p>
 
   <h2>Accessibility service</h2>
   <p>The app's <span class="mono">NoctronAccessibilityService</span> exists for one purpose: to lock
@@ -273,7 +281,7 @@
   welcome at <a href="https://github.com/hafnar-utv/noctron-launcher/issues">github.com/hafnar-utv/noctron-launcher/issues</a>.</p>
 
   <footer>
-    Noctron Launcher · <span class="mono">com.noctron.launcher</span> · Privacy Policy effective 2026-11-24
+    Noctron Launcher · <span class="mono">com.noctron.launcher</span> · Privacy Policy effective 2026-12-27
   </footer>
 </main>
 </body>
