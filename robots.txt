@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hafnar-utv.github.io/noctron-launcher/sitemap.xml
