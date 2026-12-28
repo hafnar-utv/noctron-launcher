@@ -1,0 +1,34 @@
+name: Generate Changelog & RSS Feed
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - releases.json
+      - scripts/build_changelog.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate changelog.html and feed.xml
+        run: python3 scripts/build_changelog.py
+
+      - name: Commit updated changelog and RSS feed
+        run: |
+          if git diff --quiet changelog.html feed.xml; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add changelog.html feed.xml
+          git commit -m "chore(changelog): regenerate changelog.html and feed.xml [skip ci]"
+          git push

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Noctron Launcher Changelog</title>
+    <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html</link>
+    <description>Release history and highlights for Noctron Launcher (com.noctron.launcher).</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <atom:link href="https://hafnar-utv.github.io/noctron-launcher/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Noctron Launcher v1.87</title>
+      <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.87</link>
+      <guid isPermaLink="true">https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.87</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<ul><li>Introduced Noctron Pro, an optional one-time lifetime unlock (no subscriptions or accounts) for Pro themes, icon packs, widget stacks, Terminal Player, and animated retro hub glyphs — all existing early adopters and closed testers are grandfathered in free forever.</li><li>Added live Pro previews in Theme Hub and long-press menus on media cards.</li><li>Removed unused permissions and improved Theme Hub keyboard input, widget accent remapping, and settings reliability.</li></ul>]]></description>
+    </item>
+    <item>
+      <title>Noctron Launcher v1.86</title>
+      <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.86</link>
+      <guid isPermaLink="true">https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.86</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<ul><li>Long-press app results in the Command Bar to open the app menu.</li><li>Improved home widget tap reliability and smoother bottom-sheet transitions.</li><li>Refined monochrome rendering for Silent Hub glyphs.</li></ul>]]></description>
+    </item>
+  </channel>
+</rss>

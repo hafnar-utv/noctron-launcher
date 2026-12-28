@@ -6,6 +6,7 @@
 <title>Changelog — Noctron Launcher</title>
 <meta name="description" content="Release history and highlights for Noctron Launcher (com.noctron.launcher).">
 <meta name="theme-color" content="#050608">
+<link rel="alternate" type="application/rss+xml" title="Noctron Launcher Changelog" href="https://hafnar-utv.github.io/noctron-launcher/feed.xml">
 <style>
   :root {
     color-scheme: dark;
@@ -38,12 +39,35 @@
     margin-bottom: 32px;
   }
   .back:hover, .back:focus-visible { color: var(--accent); }
+  .title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
   h1 {
     font-size: 24px;
     font-weight: 400;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    margin: 0 0 12px;
+    margin: 0;
+  }
+  .rss-link {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 12.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 4px 10px;
+    white-space: nowrap;
+    transition: border-color 150ms ease, color 150ms ease;
+  }
+  .rss-link:hover, .rss-link:focus-visible {
+    color: var(--fg);
+    border-color: #5A6272;
   }
   .lead {
     margin: 0 0 36px;
@@ -72,6 +96,13 @@
     color: var(--fg);
     margin: 0;
   }
+  .release-head h2 a.anchor {
+    color: inherit;
+    text-decoration: none;
+  }
+  .release-head h2 a.anchor:hover {
+    text-decoration: underline;
+  }
   .release-date {
     color: var(--muted);
     font-size: 13px;
@@ -96,7 +127,7 @@
   }
   @media (max-width: 520px) {
     body { padding: 36px 16px 64px; font-size: 14px; }
-    .release-head { flex-wrap: wrap; gap: 4px; }
+    .title-row, .release-head { flex-wrap: wrap; gap: 8px; }
   }
 </style>
 </head>
@@ -104,12 +135,15 @@
 <main>
   <a class="back" href="index.html">← Noctron Launcher</a>
 
-  <h1>Changelog</h1>
+  <div class="title-row">
+    <h1>Changelog</h1>
+    <a class="rss-link" href="feed.xml">RSS Feed</a>
+  </div>
   <p class="lead">Highlights from public Google Play releases of Noctron Launcher.</p>
 
-  <article class="release">
+  <article class="release" id="v1.87">
     <div class="release-head">
-      <h2>v1.87</h2>
+      <h2><a class="anchor" href="#v1.87">v1.87</a></h2>
       <span class="release-date">December 2026</span>
     </div>
     <ul>
@@ -119,9 +153,9 @@
     </ul>
   </article>
 
-  <article class="release">
+  <article class="release" id="v1.86">
     <div class="release-head">
-      <h2>v1.86</h2>
+      <h2><a class="anchor" href="#v1.86">v1.86</a></h2>
       <span class="release-date">December 2026</span>
     </div>
     <ul>
@@ -132,7 +166,7 @@
   </article>
 
   <footer>
-    Noctron Launcher · <a href="index.html">Home</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="licenses.html">Licenses</a>
+    Noctron Launcher · <a href="index.html">Home</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="licenses.html">Licenses</a> · <a href="feed.xml">RSS</a>
   </footer>
 </main>
 </body>

@@ -1,0 +1,22 @@
+[
+  {
+    "version": "v1.87",
+    "date": "2026-12-28",
+    "displayDate": "December 2026",
+    "highlights": [
+      "Introduced Noctron Pro, an optional one-time lifetime unlock (no subscriptions or accounts) for Pro themes, icon packs, widget stacks, Terminal Player, and animated retro hub glyphs — all existing early adopters and closed testers are grandfathered in free forever.",
+      "Added live Pro previews in Theme Hub and long-press menus on media cards.",
+      "Removed unused permissions and improved Theme Hub keyboard input, widget accent remapping, and settings reliability."
+    ]
+  },
+  {
+    "version": "v1.86",
+    "date": "2026-12-25",
+    "displayDate": "December 2026",
+    "highlights": [
+      "Long-press app results in the Command Bar to open the app menu.",
+      "Improved home widget tap reliability and smoother bottom-sheet transitions.",
+      "Refined monochrome rendering for Silent Hub glyphs."
+    ]
+  }
+]
