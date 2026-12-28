@@ -7,6 +7,11 @@
     <language>en</language>
     <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://hafnar-utv.github.io/noctron-launcher/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://hafnar-utv.github.io/noctron-launcher/assets/noctron-icon.png</url>
+      <title>Noctron Launcher Changelog</title>
+      <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html</link>
+    </image>
     <item>
       <title>Noctron Launcher v1.87</title>
       <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.87</link>

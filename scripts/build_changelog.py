@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://hafnar-utv.github.io/noctron-launcher"
 CHANGELOG_URL = f"{SITE_URL}/changelog.html"
 FEED_URL = f"{SITE_URL}/feed.xml"
+ICON_URL = f"{SITE_URL}/assets/noctron-icon.png"
 
 
 def parse_rfc2822(iso_date: str) -> str:
@@ -49,6 +50,8 @@ def build_changelog_html(releases: list[dict]) -> str:
 <title>Changelog — Noctron Launcher</title>
 <meta name="description" content="Release history and highlights for Noctron Launcher (com.noctron.launcher).">
 <meta name="theme-color" content="#050608">
+<link rel="icon" type="image/png" href="assets/noctron-icon.png">
+<link rel="apple-touch-icon" href="assets/noctron-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Noctron Launcher Changelog" href="{FEED_URL}">
 <style>
   :root {{
@@ -228,6 +231,11 @@ def build_rss_xml(releases: list[dict]) -> str:
     <language>en</language>
     <lastBuildDate>{last_build}</lastBuildDate>
     <atom:link href="{FEED_URL}" rel="self" type="application/rss+xml" />
+    <image>
+      <url>{ICON_URL}</url>
+      <title>Noctron Launcher Changelog</title>
+      <link>{CHANGELOG_URL}</link>
+    </image>
 {items_block}
   </channel>
 </rss>
