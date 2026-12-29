@@ -23,7 +23,7 @@ body:
     id: versions
     attributes:
       label: Android & Noctron version
-      placeholder: e.g. Android 15 · Noctron 1.86
+      placeholder: e.g. Android 15 · Noctron 1.87
     validations:
       required: true
   - type: textarea

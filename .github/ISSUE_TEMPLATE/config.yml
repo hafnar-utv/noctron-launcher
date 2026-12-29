@@ -3,3 +3,6 @@ contact_links:
   - name: Noctron Launcher Website
     url: https://hafnar-utv.github.io/noctron-launcher/
     about: Overview, screenshots, privacy policy, and Google Play link.
+  - name: Release Changelog
+    url: https://hafnar-utv.github.io/noctron-launcher/changelog.html
+    about: Check what's new and recently fixed in each Google Play release.
