@@ -5,13 +5,20 @@
     <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html</link>
     <description>Release history and highlights for Noctron Launcher (com.noctron.launcher).</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://hafnar-utv.github.io/noctron-launcher/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hafnar-utv.github.io/noctron-launcher/assets/noctron-icon.png</url>
       <title>Noctron Launcher Changelog</title>
       <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html</link>
     </image>
+    <item>
+      <title>Noctron Launcher v1.88</title>
+      <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.88</link>
+      <guid isPermaLink="true">https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.88</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<ul><li>Added 3 new Noctron Pro header widgets: Orbital Ring, Dot Dial, and Vernier Scale.</li><li>Added a dedicated Widgets tab in Theme Hub to browse and toggle native headers and per-style accent lines.</li><li>Improved 120 fps Command Bar search smoothness with reduced flicker and cleaner spacing.</li><li>Fixed agenda widget event dates crossing the year boundary, and updated internal libraries for stability.</li></ul>]]></description>
+    </item>
     <item>
       <title>Noctron Launcher v1.87</title>
       <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.87</link>

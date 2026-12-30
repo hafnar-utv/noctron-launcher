@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noctron Pro — Noctron Launcher</title>
+<meta name="description" content="Noctron Pro — an optional one-time lifetime unlock (no subscriptions or accounts) for Pro themes, header widgets, icon packs, widget stacks, Terminal Player, and animated retro hub glyphs.">
+<meta name="theme-color" content="#050608">
+<link rel="icon" type="image/png" href="assets/noctron-icon.png">
+<link rel="apple-touch-icon" href="assets/noctron-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Noctron Launcher Changelog" href="https://hafnar-utv.github.io/noctron-launcher/feed.xml">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #050608;
+    --panel: #0B0C0F;
+    --fg: #E7E9EC;
+    --muted: #8A929D;
+    --line: #23262B;
+    --accent: #C7CED8;
+    --gold: #E6C785;
+    --gold-line: rgba(201, 164, 92, 0.30);
+    --mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--mono);
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    padding: 56px 24px 80px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .back {
+    display: inline-block;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    margin-bottom: 32px;
+  }
+  .back:hover, .back:focus-visible { color: var(--accent); }
+  .pro-hero {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+  .pro-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    border: 1px solid var(--gold-line);
+    background: #000;
+    flex-shrink: 0;
+    display: block;
+  }
+  h1 {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0;
+  }
+  .sub {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .lead {
+    margin: 0 0 28px;
+    color: #D3D7DD;
+    font-size: 14.5px;
+  }
+  .pro-card {
+    background: var(--panel);
+    border: 1px solid var(--gold-line);
+    border-radius: 8px;
+    padding: 22px 24px;
+  }
+  h2 {
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 16px;
+  }
+  ul.features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  ul.features li {
+    color: #D3D7DD;
+    font-size: 14.5px;
+    padding-left: 16px;
+    position: relative;
+  }
+  ul.features li::before {
+    content: "›";
+    position: absolute;
+    left: 0;
+    color: #C9A45C;
+  }
+  ul.features strong {
+    color: var(--fg);
+    font-weight: 600;
+  }
+  .note {
+    margin: 24px 0 0;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .cta {
+    margin-top: 24px;
+  }
+  .play-badge {
+    display: inline-block;
+    margin-left: -10px;
+    line-height: 0;
+    transition: opacity 150ms ease, transform 150ms ease;
+  }
+  .play-badge:hover, .play-badge:focus-visible {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    outline: none;
+  }
+  .play-badge img {
+    display: block;
+    height: 62px;
+    width: auto;
+  }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 48px;
+    color: var(--muted);
+    font-size: 12.5px;
+    letter-spacing: 0.04em;
+  }
+  @media (max-width: 680px) {
+    body { padding: 32px 16px 56px; font-size: 14.5px; }
+    .pro-card { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← Noctron Launcher</a>
+
+  <div class="pro-hero">
+    <img class="pro-icon" src="assets/noctron-pro.png" alt="Noctron Pro icon" width="512" height="512">
+    <div>
+      <h1>Noctron Pro</h1>
+      <p class="sub">One-time purchase · No subscription · No account</p>
+    </div>
+  </div>
+
+  <p class="lead">The core launcher stays free with no ads, no analytics, and no tracking. Unlock Noctron Pro once via Google Play to support development and enable:</p>
+
+  <section class="pro-card" aria-labelledby="included-heading">
+    <h2 id="included-heading">Included in Noctron Pro</h2>
+    <ul class="features">
+      <li><strong>4 Pro Themes &amp; Saved Themes</strong> — Amber Glow, Winter Freeze, Neon Synth, Solar Flare, the Saved Themes library, and custom Secondary &amp; Accent-Line hex colours.</li>
+      <li><strong>Pro Header Widgets</strong> — Orbital Ring, Dot Dial, and Vernier Scale clock &amp; battery headers with independent accent rails.</li>
+      <li><strong>Icon Packs &amp; Custom Icons</strong> — third-party icon packs, per-app icon overrides, and the Random Color Mixer.</li>
+      <li><strong>Widget Stacks &amp; Drop-down Widgets</strong> — multi-widget home stacks (2+ paged widgets), nested app drop-down widgets, and per-widget accent colours.</li>
+      <li><strong>Pro Media &amp; Retro Hub Glyphs</strong> — Terminal Player, 4 Pro EQ styles, and 7 animated retro dot-matrix Notification Hub glyphs.</li>
+      <li><strong>All future Pro features included</strong> — one purchase, yours for good; later Pro additions arrive unlocked automatically.</li>
+    </ul>
+  </section>
+
+  <p class="note">Early adopters and closed testers who installed Noctron before v1.87 are automatically grandfathered into Noctron Pro free forever.</p>
+
+  <div class="cta">
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.noctron.launcher" target="_blank" rel="noopener">
+      <img src="assets/google-play-badge.png" alt="Get it on Google Play" width="160" height="62">
+    </a>
+  </div>
+
+  <footer>
+    Noctron Launcher · Android · <a href="index.html">Home</a> · <a href="changelog.html">Changelog</a> · <a href="https://github.com/hafnar-utv/noctron-launcher">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
