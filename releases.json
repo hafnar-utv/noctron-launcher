@@ -1,5 +1,16 @@
 [
   {
+    "version": "v1.89",
+    "date": "2026-12-31",
+    "displayDate": "December 2026",
+    "highlights": [
+      "Added a toggle to hide the Command Bar on the home screen, plus an Open Command Bar gesture and empty-space long-press shortcut.",
+      "Expanded notification cards now show full multi-message conversation threads and toggleable image thumbnails with tap-to-preview.",
+      "Polished slash-command hints, home widget anchoring, Settings row alignment, and long-press search retention.",
+      "Made the Noctron Pro card in Settings → General clickable to inspect your active Lifetime / Early Adopter status."
+    ]
+  },
+  {
     "version": "v1.88",
     "date": "2026-12-30",
     "displayDate": "December 2026",

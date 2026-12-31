@@ -5,13 +5,20 @@
     <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html</link>
     <description>Release history and highlights for Noctron Launcher (com.noctron.launcher).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://hafnar-utv.github.io/noctron-launcher/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://hafnar-utv.github.io/noctron-launcher/assets/noctron-icon.png</url>
       <title>Noctron Launcher Changelog</title>
       <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html</link>
     </image>
+    <item>
+      <title>Noctron Launcher v1.89</title>
+      <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.89</link>
+      <guid isPermaLink="true">https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.89</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<ul><li>Added a toggle to hide the Command Bar on the home screen, plus an Open Command Bar gesture and empty-space long-press shortcut.</li><li>Expanded notification cards now show full multi-message conversation threads and toggleable image thumbnails with tap-to-preview.</li><li>Polished slash-command hints, home widget anchoring, Settings row alignment, and long-press search retention.</li><li>Made the Noctron Pro card in Settings → General clickable to inspect your active Lifetime / Early Adopter status.</li></ul>]]></description>
+    </item>
     <item>
       <title>Noctron Launcher v1.88</title>
       <link>https://hafnar-utv.github.io/noctron-launcher/changelog.html#v1.88</link>
